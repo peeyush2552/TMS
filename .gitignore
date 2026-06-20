@@ -1,0 +1,41 @@
+# Dependencies
+**/node_modules/
+**/dist/
+**/build/
+
+# Environment files
+**/.env
+**/.env.local
+**/.env.production
+!**/.env.example
+
+# Logs
+**/logs/
+**/*.log
+npm-debug.log*
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Angular
+**/angular/cache/
+**/.angular/
+**/.angular/cache/
+
+# Vercel
+.vercel
+**/.vercel/
+
+# Testing
+**/coverage/
+
+# Misc
+*.orig
+.cache/
